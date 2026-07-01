@@ -1,0 +1,29 @@
+2026-06-18 18:26:28,087 - INFO - Created directory: demo
+2026-06-18 18:26:28,091 - INFO - Created text file: demo\preet.txt
+2026-06-18 18:26:28,093 - INFO - Created CSV file: demo\data.csv
+2026-06-18 18:26:28,094 - INFO - Sample files created successfully.
+2026-06-18 18:26:28,095 - INFO - Read file: demo\preet.txt
+2026-06-18 18:26:28,099 - INFO - Moved and renamed file from demo\preet.txt to demo\lily.txt
+2026-06-18 18:26:28,100 - INFO - Processed CSV row: Task_A - Completed
+2026-06-18 18:26:28,101 - INFO - Processed CSV row: Task_B - Pending
+2026-06-18 18:26:28,101 - INFO - File operation sequence completed.
+2026-06-18 18:26:28,148 - INFO - Listed files in directory: demo
+2026-06-21 17:29:57,232 - INFO - Created directory: Task
+2026-06-21 17:29:57,281 - INFO - Created text file: Task\data.txt
+2026-06-21 17:29:57,284 - INFO - Created CSV file: Task\data.csv
+2026-06-21 17:29:57,284 - INFO - Sample files created successfully.
+2026-06-21 17:29:57,285 - INFO - Read file: Task\data.txt
+2026-06-21 17:29:57,288 - INFO - Moved and renamed file from Task\data.txt to Task\newdata.txt
+2026-06-21 17:29:57,289 - INFO - Processed CSV row: Task_A - Completed
+2026-06-21 17:29:57,289 - INFO - Processed CSV row: Task_B - Pending
+2026-06-21 17:29:57,290 - INFO - File operation sequence completed.
+2026-06-21 17:29:57,291 - INFO - Listed files in directory: Task
+2026-06-21 17:30:53,809 - INFO - Created text file: demo\Task.txt
+2026-06-21 17:30:53,812 - INFO - Created CSV file: demo\data.csv
+2026-06-21 17:30:53,812 - INFO - Sample files created successfully.
+2026-06-21 17:30:53,814 - INFO - Read file: demo\Task.txt
+2026-06-21 17:30:53,818 - INFO - Moved and renamed file from demo\Task.txt to demo\newdata.txt
+2026-06-21 17:30:53,819 - INFO - Processed CSV row: Task_A - Completed
+2026-06-21 17:30:53,820 - INFO - Processed CSV row: Task_B - Pending
+2026-06-21 17:30:53,820 - INFO - File operation sequence completed.
+2026-06-21 17:30:53,822 - INFO - Listed files in directory: demo
